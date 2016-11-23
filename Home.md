@@ -19,7 +19,6 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
 - Computer Science Principles
   - [ ] Algorithms
   - [ ] Data Structures
-  - [ ]
 
 #### Future Steps
 
