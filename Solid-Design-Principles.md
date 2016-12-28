@@ -1,5 +1,6 @@
-- [ ] S
-- [ ] O
-- [ ] L
-- [ ] I
-- [ ] D
+- Principles of OOP Design
+    - [ ] S - [Single Responsibility Principle](http://www.oodesign.com/single-responsibility-principle.html) | [Single Responsibility to each Object](http://www.javacodegeeks.com/2011/11/solid-single-responsibility-principle.html)
+    - [ ] O - [Open/Closed Principle](http://www.oodesign.com/open-close-principle.html) | [Objects open for Extension, not modification](https://en.wikipedia.org/wiki/Open/closed_principle)
+    - [ ] L - [Liskov Substitution Principle](http://www.oodesign.com/liskov-s-substitution-principle.html) | [Base/Derived class follow 'IS A' principle](http://stackoverflow.com/questions/56860/what-is-the-liskov-substitution-principle)
+    - [ ] I - [Interface Segregation Principle](http://www.oodesign.com/interface-segregation-principle.html)
+    - [ ] D - [Dependency Inversion Principle](http://www.oodesign.com/dependency-inversion-principle.html)
