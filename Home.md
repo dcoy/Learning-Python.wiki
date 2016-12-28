@@ -9,7 +9,7 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
 - Programming Design Principles
  - [ ] OOP Design
  - [ ] Core Principles
- - [ ] SOLID
+ - [ ] [SOLID](https://github.com/obsidianspork/Learning-Python/wiki/Solid-Design-Principles)
 
 - Learn the developer ways
   - [ ] Core Python Syntax
