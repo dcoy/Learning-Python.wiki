@@ -1,4 +1,4 @@
-Link to my repo on Python Algorithms: [https://github.com/obsidianspork/pythonProblemSolving](https://github.com/obsidianspork/pythonProblemSolving)
+Link to my repo on Python Algorithms: [Python Problem Solving](https://github.com/obsidianspork/Problem-Solving/tree/master/pythonProblemSolving)
 
 ## Contents
 - [ ] [Algorithm Efficiency](#algorithm-efficiency)
